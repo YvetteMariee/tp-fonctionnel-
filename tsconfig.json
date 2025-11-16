@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "es2019",       // activation de flatMap et d’autres fonctions modernes
+    "module": "commonjs",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true
+  },
+  "include": ["**/*.ts"]
+}
